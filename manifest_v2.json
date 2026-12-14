@@ -1,0 +1,91 @@
+{
+  "item": {
+    "id": "com.kjsjksjsjaiwjjw.mail",
+    "restype": "quick_app",
+    "name": "腕上邮箱",
+    "description": "在手表上收发邮件。QQ、163、Gmail、Outlook 这些都可以添加，验证码抬手就能看，要回信直接在手表上打字。可以搜索、可以看图，查看的邮件没有网。售价3.99元。后续会为所有已购买用户提供永久更新。",
+    "preview": [
+      "media/wrist-mail-cover_v2_1200x800.png",
+      "media/redmi_watch-2026-12-14-21-06-52.png",
+      "media/redmi_watch-2026-12-14-21-07-15.png",
+      "media/redmi_watch-2026-12-14-21-06-57.png",
+      "media/xiaomi_s4-2026-12-14-21-13-27.png",
+      "media/xiaomi_s4-2026-12-14-21-13-32.png",
+      "media/xiaomi_s4-2026-12-14-21-12-38.png",
+      "media/redmi_watch-2026-12-14-21-07-43.png"
+    ],
+    "icon": "media/icon_1797256781636.png",
+    "cover": "media/wrist-mail-cover_v2_1200x800.png",
+    "author": [
+      {
+        "name": "xuFrancisco",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "官网",
+      "url": "https://cloudband.store/",
+      "icon": "globe"
+    },
+    {
+      "title": "腕上邮箱",
+      "url": "https://cloudband.store/apps/wristmail",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.8.0",
+      "file_name": "downloads/wrist-mail-watch-1.8.0.rpk",
+      "versionCode": 11
+    },
+    "xmrw5xring": {
+      "version": "1.8.0",
+      "file_name": "downloads/wrist-mail-watch-1.8.0.rpk",
+      "versionCode": 11
+    },
+    "xmrw6": {
+      "version": "1.8.0",
+      "file_name": "downloads/wrist-mail-watch-1.8.0.rpk",
+      "versionCode": 11
+    },
+    "xmws4": {
+      "version": "1.8.0",
+      "file_name": "downloads/wrist-mail-watch-1.8.0.rpk",
+      "versionCode": 11
+    },
+    "xmws441": {
+      "version": "1.8.0",
+      "file_name": "downloads/wrist-mail-watch-1.8.0.rpk",
+      "versionCode": 11
+    },
+    "xmws3": {
+      "version": "1.8.0",
+      "file_name": "downloads/wrist-mail-watch-1.8.0.rpk",
+      "versionCode": 11
+    },
+    "xmws4xring": {
+      "version": "1.8.0",
+      "file_name": "downloads/wrist-mail-watch-1.8.0.rpk",
+      "versionCode": 11
+    },
+    "xmb9p": {
+      "version": "1.8.0",
+      "file_name": "downloads/wrist-mail-watch-1.8.0.rpk",
+      "versionCode": 11
+    },
+    "xmws5": {
+      "version": "1.8.0",
+      "file_name": "downloads/wrist-mail-watch-1.8.0.rpk",
+      "versionCode": 11
+    },
+    "xmws541": {
+      "version": "1.8.0",
+      "file_name": "downloads/wrist-mail-watch-1.8.0.rpk",
+      "versionCode": 11
+    }
+  },
+  "ext": {}
+}
